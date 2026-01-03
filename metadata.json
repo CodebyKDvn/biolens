@@ -1,0 +1,7 @@
+{
+  "name": "BioLens - Nhận diện Thực vật",
+  "description": "Ứng dụng nhận diện cây trồng, hoa và thực vật bằng AI tiên tiến. Chụp ảnh và khám phá thế giới tự nhiên ngay lập tức.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
